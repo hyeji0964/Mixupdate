@@ -1,0 +1,17 @@
+{
+  "api": 1,
+  "modules": {
+    "hp": {
+      "1.00": "4b346791e339be2ef7b5ad1f44ed8600e141e27b4e2f5a23603ab6357981f085"
+    },
+    "timer": {
+      "1.00": "854ed2500639f49e4c6487dbcafea2beb93b27cc2fc8e21a0180615c933c114e"
+    },
+    "xp": {
+      "1.00": "e9935e00acea913914eeaafec7d7620cb9ad3455a60eaf31ec013120d85e69ac"
+    },
+    "potion": {
+      "1.00": "7f1dae75ee54219261befd8fa35b79520ea7c1a7ea2d340c57a2ec5a044d684b"
+    }
+  }
+}
