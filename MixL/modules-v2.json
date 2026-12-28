@@ -1,13 +1,13 @@
 {
   "api": 2,
-  "launcher": "2.01",
+  "launcher": "2.03",
   "menu": [
     {
       "id": "admintool",
       "title": "관리자전용계정관리",
-      "version": "1.00",
-      "delivery": "1.98",
-      "sha256": "56c23894cd04bbac5e1492c6dea7f82c2ff7bd9853dee76e30c09a7b364bf455"
+      "version": "1.01",
+      "delivery": "1.97",
+      "sha256": "b51964ec1c4cf3b70a0671f62b739f3c248c532a894b9be0cc8717a02393d0d3"
     },
     {
       "id": "multitool",
