@@ -1,6 +1,6 @@
 {
   "api": 2,
-  "launcher": "2.00",
+  "launcher": "2.01",
   "menu": [
     {"id":"hp","title":"체력경고"},
     {"id":"timer","title":"타이머"},
