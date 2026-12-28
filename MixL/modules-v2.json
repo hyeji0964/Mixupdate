@@ -2,11 +2,35 @@
   "api": 2,
   "launcher": "2.01",
   "menu": [
-    {"id":"hp","title":"체력경고"},
-    {"id":"timer","title":"타이머"},
-    {"id":"xp","title":"경험치 확인"},
-    {"id":"potion","title":"자동물약"},
-    {"id":"multitool","title":"다기능","version":"1.00","delivery":"1.99","sha256":"740b171352cf589467348059a6641878b81ea35ae96bb8d3d7b7785f7ee502f3"},
-    {"id":"admintool","title":"관리자전용계정관리","version":"1.00","delivery":"1.98","sha256":"56c23894cd04bbac5e1492c6dea7f82c2ff7bd9853dee76e30c09a7b364bf455"}
+    {
+      "id": "admintool",
+      "title": "관리자전용계정관리",
+      "version": "1.00",
+      "delivery": "1.98",
+      "sha256": "56c23894cd04bbac5e1492c6dea7f82c2ff7bd9853dee76e30c09a7b364bf455"
+    },
+    {
+      "id": "multitool",
+      "title": "다기능",
+      "version": "1.00",
+      "delivery": "1.99",
+      "sha256": "740b171352cf589467348059a6641878b81ea35ae96bb8d3d7b7785f7ee502f3"
+    },
+    {
+      "id": "hp",
+      "title": "체력경고"
+    },
+    {
+      "id": "potion",
+      "title": "자동물약"
+    },
+    {
+      "id": "xp",
+      "title": "경험치 확인"
+    },
+    {
+      "id": "timer",
+      "title": "타이머"
+    }
   ]
 }
