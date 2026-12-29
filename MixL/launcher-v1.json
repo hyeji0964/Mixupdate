@@ -1,7 +1,7 @@
 {
-  "version": "2.07",
-  "notes": "자동 업데이트 후 로그인 및 기능 목록 확인 시 이전 실행기 정리 · 실행기 업데이트 알림과 조회 재시도",
+  "version": "2.08",
+  "notes": "버전 목록 새로 조회 및 교차 확인 · 수동 확인 실패 시 자동 재시도",
   "shared": 25980526,
-  "sha256": "7289fd3de1410e127b3ec8bc65c514ffc55798662cfe3ac24ae09b01be18c0c7",
-  "exe": "cfb5bf3c87db7cff944776125ea158db7b62a17a0b2a1b252d100be5c94b9567"
+  "sha256": "1cf2d772077bd2e8a1608c554fe8eb49fe7cec2c0c90e765482da28f5ae65d4b",
+  "exe": "b90c676f55caa9dd278f9570f2484335edd2e2d66f57d897d8652f2838a746ea"
 }
