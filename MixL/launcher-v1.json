@@ -1,7 +1,7 @@
 {
-  "version": "2.08",
-  "notes": "버전 목록 새로 조회 및 교차 확인 · 수동 확인 실패 시 자동 재시도",
+  "version": "2.09",
+  "notes": "이전 실행기 잠금 시 삭제 재시도 및 재시작 시 임시 폴더 참조 분리",
   "shared": 25980526,
-  "sha256": "1cf2d772077bd2e8a1608c554fe8eb49fe7cec2c0c90e765482da28f5ae65d4b",
-  "exe": "b90c676f55caa9dd278f9570f2484335edd2e2d66f57d897d8652f2838a746ea"
+  "sha256": "57f51c9f3640d47ac38b0bcc32aa6d8484976ebee0675b09d106cc38570c2a09",
+  "exe": "14c357eb2024f4fc71f7b423614ef375478023baed885aa3698b55839d19af87"
 }
