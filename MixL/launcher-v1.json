@@ -1,7 +1,7 @@
 {
-  "version": "2.03",
-  "notes": "관리자 메뉴 순서 적용 및 페이지 제목 정리",
+  "version": "2.04",
+  "notes": "기능별 설정 표시 및 기본값 복원 분리 · 관리자 설정 버튼 숨김",
   "shared": 25980526,
-  "sha256": "b5f66c623cfac87e3fb993fea053ab3f403265ccf1f10654c55a9df1fdbd4daf",
-  "exe": "45ff77a16e41701c03af6b38216ffe512f355f5f457eaa35900eb59aff75d8e3"
+  "sha256": "31da6a22f1c6c8af2a5a2a37f0ff2b55e5088894a9e61847b3881e3260e762c5",
+  "exe": "53b94a5df095b7a97fb2953f39a3c1e604e06b7dd4b08e8798cc57bd8d9e21a6"
 }
