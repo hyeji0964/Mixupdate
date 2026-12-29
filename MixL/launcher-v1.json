@@ -1,7 +1,7 @@
 {
-  "version": "2.06",
-  "notes": "이전 실행 파일 MixL(Ver2.05).exe 이름을 말랑이로 정리",
+  "version": "2.07",
+  "notes": "자동 업데이트 후 로그인 및 기능 목록 확인 시 이전 실행기 정리 · 실행기 업데이트 알림과 조회 재시도",
   "shared": 25980526,
-  "sha256": "b8ea90bf7d70ae3e3d964edb13f2f7b85f53f900337486336b1562a337eafffd",
-  "exe": "ba4449742febc349fc58218144d0e1b1c21833764c64d0559f65d061a42affc8"
+  "sha256": "7289fd3de1410e127b3ec8bc65c514ffc55798662cfe3ac24ae09b01be18c0c7",
+  "exe": "cfb5bf3c87db7cff944776125ea158db7b62a17a0b2a1b252d100be5c94b9567"
 }
