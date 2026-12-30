@@ -1,7 +1,7 @@
 {
-  "version": "2.10",
-  "notes": "허용된 추가 기능과 개별 업데이트를 로그인 시 메모리에만 불러옵니다. 기존 modules 폴더는 사용하지 않습니다.",
+  "version": "2.11",
+  "notes": "실행파일 자체 검사 및 기능 실행 전 서버 권한 재확인",
   "shared": 25980526,
-  "sha256": "713240aae35e6b1d3c656b25ba1c431fd144e3dbb5a3f4121c11d3820225eb1e",
-  "exe": "fe24bd19153510ea8644c97ec3118df96527d25a4f76437460e6c6a80b092744"
+  "sha256": "6bb8e04544daf407495baa583ec93423d194ecd19ffd1156d07021acb4d348ac",
+  "exe": "cbac18143ee4dc918575fc4645346babb3cb6eb3b36bb2dbe5301d5393ae3484"
 }
