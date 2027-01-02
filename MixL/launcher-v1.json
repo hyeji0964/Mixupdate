@@ -1,7 +1,7 @@
 {
-  "version": "2.11",
-  "notes": "실행파일 자체 검사 및 기능 실행 전 서버 권한 재확인",
+  "version": "2.15",
+  "notes": "아이템 감지 1.03 · 희귀와 폐줍 목록 분리, 전체 및 개별 감지, 표시 개수 제한 해제",
   "shared": 25980526,
-  "sha256": "6bb8e04544daf407495baa583ec93423d194ecd19ffd1156d07021acb4d348ac",
-  "exe": "cbac18143ee4dc918575fc4645346babb3cb6eb3b36bb2dbe5301d5393ae3484"
+  "sha256": "7a0911283144c660a236f89aa4c5a8d130ed204e623c7a1431a457fb253aaccd",
+  "exe": "387e9976091be81dbf2b3c1ff6ac432fb5974f40d994fc00ebc344d508691a73"
 }
