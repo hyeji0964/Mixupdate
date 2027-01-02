@@ -1,7 +1,7 @@
 {
-  "version": "2.16",
-  "notes": "관리자 허용 기능에 아이템 감지 추가. 다기능 없이 단독 권한으로 이용할 수 있습니다.",
+  "version": "2.17",
+  "notes": "등급별 권한과 개인별 예외, 등급 생성·수정 및 정렬, 기능별 이용 등급과 만료일 표시",
   "shared": 25980526,
-  "sha256": "b40ae49a2878454c4ccb5a829e9006a43bf7536d8c9d6fe8f1c0ba68fed17b43",
-  "exe": "c184d2aaa2de154affdea75e98030420f43a9e11d8853da63a2f7e515425c5df"
+  "sha256": "591113deb27f555a08937e5c4160be502ca9da31418ff2304baa5c91a54d81e7",
+  "exe": "ec05fb3f54d1fbd2b30d61704542ada8349f134529fc7fa33a9134ab9b18b47b"
 }
