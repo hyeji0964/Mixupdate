@@ -1,6 +1,6 @@
 {
   "api": 2,
-  "launcher": "2.15",
+  "launcher": "2.16",
   "menu": [
     {
       "id": "admintool",
@@ -15,6 +15,13 @@
       "version": "1.00",
       "delivery": "1.99",
       "sha256": "740b171352cf589467348059a6641878b81ea35ae96bb8d3d7b7785f7ee502f3"
+    },
+    {
+      "id": "items",
+      "title": "아이템 감지",
+      "version": "1.04",
+      "delivery": "1.96",
+      "sha256": "2825fc828327d0aa080654219d65d55d23515eaa826b5cf38701bdde5ec337c2"
     },
     {
       "id": "hp",
