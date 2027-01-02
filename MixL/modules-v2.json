@@ -5,9 +5,9 @@
     {
       "id": "admintool",
       "title": "관리자전용계정관리",
-      "version": "1.03",
-      "delivery": "1.94",
-      "sha256": "765511c738fe902a9d46f3eb01b2168c1c6277f2ea6d77ee26b0db5eca21ee17"
+      "version": "1.04",
+      "delivery": "1.93",
+      "sha256": "6ceafa274dae00057d8c2143247395925fe2ace43b2729b9a47e6b08c00ea94e"
     },
     {
       "id": "multitool",
